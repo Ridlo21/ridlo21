@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 ![Ainur Ridlo](img/header-1.png)
 #### Hello, I'm Ainur Ridlo, S.Kom. 👋
 
-A passionate web developer from Indonesia, specializing in Laravel and modern web applications.
+A passionate web developer from Malaysia, specializing in Laravel and modern web applications.
 
 - 🔭 I’m currently working on educational and management web applications using Laravel.
 - 🌱 I’m currently learning software architecture, UI/UX design, and interactive web application development.
